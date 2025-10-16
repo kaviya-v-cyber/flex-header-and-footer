@@ -1,0 +1,39 @@
+.head{
+    display: flex;
+    background-color: deepskyblue;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+.div{
+    display: flex;
+    height: 400px;
+}
+.left{
+    background-color: red;
+    width: 400px;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    background-color: green;
+    width: 750px;
+    justify-content: center;
+    align-items: center;
+}
+.right{
+    background-color: yellow;
+    width: 400px;
+    justify-content: center;
+    align-items: center;
+}
+.foot{
+    display: flex;
+    background-color: blueviolet;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    color: white;
+}
